@@ -1,0 +1,1408 @@
+{
+  "base": "https://site-0cb0e9834f9e45c38b5980910024d1b6.freebuff.page",
+  "ranAt": "2026-10-31T04:40:49.015Z",
+  "pages": [
+    {
+      "name": "home",
+      "path": "/",
+      "status": 200,
+      "layout": {
+        "hScroll": false,
+        "scrollWidth": 390,
+        "vw": 390,
+        "wide": [
+          "div.flex(5380px)"
+        ],
+        "smallTaps": 24,
+        "totalTaps": 70,
+        "smallest": [
+          {
+            "t": "Try merging two PDFs",
+            "w": 149,
+            "h": 17
+          },
+          {
+            "t": "Merge PDF",
+            "w": 74,
+            "h": 17
+          },
+          {
+            "t": "Split PDF",
+            "w": 60,
+            "h": 17
+          },
+          {
+            "t": "Extract Pages",
+            "w": 92,
+            "h": 17
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "name": "tools",
+      "path": "/tools",
+      "status": 200,
+      "layout": {
+        "hScroll": false,
+        "scrollWidth": 390,
+        "vw": 390,
+        "wide": [],
+        "smallTaps": 21,
+        "totalTaps": 55,
+        "smallest": [
+          {
+            "t": "Merge PDF",
+            "w": 74,
+            "h": 17
+          },
+          {
+            "t": "Split PDF",
+            "w": 60,
+            "h": 17
+          },
+          {
+            "t": "Extract Pages",
+            "w": 92,
+            "h": 17
+          },
+          {
+            "t": "Delete Pages",
+            "w": 87,
+            "h": 17
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "name": "editor",
+      "path": "/editor",
+      "status": 200,
+      "layout": {
+        "hScroll": false,
+        "scrollWidth": 390,
+        "vw": 390,
+        "wide": [],
+        "smallTaps": 1,
+        "totalTaps": 3,
+        "smallest": [
+          {
+            "t": "No file handy? Try a sample docume",
+            "w": 276,
+            "h": 20
+          },
+          {
+            "t": "All tools",
+            "w": 76,
+            "h": 32
+          },
+          {
+            "t": "SwiftPDF",
+            "w": 123,
+            "h": 36
+          }
+        ]
+      },
+      "errors": []
+    }
+  ],
+  "tools": [
+    {
+      "slug": "merge-pdf",
+      "status": 200,
+      "layout": {
+        "hScroll": false,
+        "scrollWidth": 390,
+        "vw": 390,
+        "wide": [],
+        "smallTaps": 48,
+        "totalTaps": 58,
+        "smallest": [
+          {
+            "t": "Home",
+            "w": 34,
+            "h": 16
+          },
+          {
+            "t": "Tools",
+            "w": 31,
+            "h": 16
+          },
+          {
+            "t": "Merge PDF",
+            "w": 74,
+            "h": 17
+          },
+          {
+            "t": "Split PDF",
+            "w": 60,
+            "h": 17
+          }
+        ]
+      },
+      "button": "Merge PDFs",
+      "result": {
+        "kind": "OK"
+      },
+      "message": "Done! 1 file ready. 2 files merged into 10 pages. merged.pdf 2.6 KB Download 100% private — runs on your device No queues, no waiting",
+      "outputs": [
+        "a.pdf 2.1 KB",
+        "b.pdf 2.1 KB",
+        "merged.pdf 2.6 KB Download"
+      ],
+      "download": {
+        "name": "merged.pdf",
+        "bytes": 2621
+      },
+      "ms": 5302,
+      "consoleErrors": []
+    },
+    {
+      "slug": "split-pdf",
+      "status": 200,
+      "layout": {
+        "hScroll": false,
+        "scrollWidth": 390,
+        "vw": 390,
+        "wide": [],
+        "smallTaps": 48,
+        "totalTaps": 59,
+        "smallest": [
+          {
+            "t": "Home",
+            "w": 34,
+            "h": 16
+          },
+          {
+            "t": "Tools",
+            "w": 31,
+            "h": 16
+          },
+          {
+            "t": "Merge PDF",
+            "w": 74,
+            "h": 17
+          },
+          {
+            "t": "Split PDF",
+            "w": 60,
+            "h": 17
+          }
+        ]
+      },
+      "button": "Split PDF",
+      "result": {
+        "kind": "OK"
+      },
+      "message": "Done! 5 files ready. 5 separate files created. phone-test_page-1.pdf 814 B Download phone-test_page-2.pdf 814 B Download phone-test_p",
+      "outputs": [
+        "phone-test_page-1.pdf 814 B Download",
+        "phone-test_page-2.pdf 814 B Download",
+        "phone-test_page-3.pdf 814 B Download",
+        "phone-test_page-4.pdf 814 B Download",
+        "phone-test_page-5.pdf 814 B Download"
+      ],
+      "download": {
+        "name": "phone-test_page-1.pdf",
+        "bytes": 814
+      },
+      "ms": 4439,
+      "consoleErrors": []
+    },
+    {
+      "slug": "extract-pages",
+      "status": 200,
+      "layout": {
+        "hScroll": false,
+        "scrollWidth": 390,
+        "vw": 390,
+        "wide": [],
+        "smallTaps": 48,
+        "totalTaps": 58,
+        "smallest": [
+          {
+            "t": "Home",
+            "w": 34,
+            "h": 16
+          },
+          {
+            "t": "Tools",
+            "w": 31,
+            "h": 16
+          },
+          {
+            "t": "Merge PDF",
+            "w": 74,
+            "h": 17
+          },
+          {
+            "t": "Split PDF",
+            "w": 60,
+            "h": 17
+          }
+        ]
+      },
+      "thumbnails": 0,
+      "note": "no thumbnails rendered",
+      "selectionFeedback": "5 pages selected — keeping 3-4",
+      "screenshot": true,
+      "button": "Extract pages",
+      "result": {
+        "kind": "OK"
+      },
+      "message": "Done! 1 file ready. Extracted 2 of 5 page(s): 3, 4. phone-test_extracted.pdf 1016 B Download 100% private — runs on your device No qu",
+      "outputs": [
+        "phone-test.pdf 2.1 KB",
+        "phone-test_extracted.pdf 1016 B Download"
+      ],
+      "download": {
+        "name": "phone-test_extracted.pdf",
+        "bytes": 1016
+      },
+      "ms": 6043,
+      "consoleErrors": []
+    },
+    {
+      "slug": "delete-pages",
+      "status": 200,
+      "layout": {
+        "hScroll": false,
+        "scrollWidth": 390,
+        "vw": 390,
+        "wide": [],
+        "smallTaps": 48,
+        "totalTaps": 58,
+        "smallest": [
+          {
+            "t": "Home",
+            "w": 34,
+            "h": 16
+          },
+          {
+            "t": "Tools",
+            "w": 31,
+            "h": 16
+          },
+          {
+            "t": "Merge PDF",
+            "w": 74,
+            "h": 17
+          },
+          {
+            "t": "Split PDF",
+            "w": 60,
+            "h": 17
+          }
+        ]
+      },
+      "thumbnails": 5,
+      "selectionFeedback": "5 pages selected — removing 2, 5",
+      "button": "Delete pages",
+      "result": {
+        "kind": "OK"
+      },
+      "message": "Done! 1 file ready. Removed 2 page(s), 3 remaining. phone-test_trimmed.pdf 1.2 KB Download 100% private — runs on your device No queu",
+      "outputs": [
+        "phone-test.pdf 2.1 KB",
+        "phone-test_trimmed.pdf 1.2 KB Download"
+      ],
+      "download": {
+        "name": "phone-test_trimmed.pdf",
+        "bytes": 1215
+      },
+      "ms": 4591,
+      "consoleErrors": []
+    },
+    {
+      "slug": "rotate-pdf",
+      "status": 200,
+      "layout": {
+        "hScroll": false,
+        "scrollWidth": 390,
+        "vw": 390,
+        "wide": [],
+        "smallTaps": 48,
+        "totalTaps": 59,
+        "smallest": [
+          {
+            "t": "Home",
+            "w": 34,
+            "h": 16
+          },
+          {
+            "t": "Tools",
+            "w": 31,
+            "h": 16
+          },
+          {
+            "t": "Merge PDF",
+            "w": 74,
+            "h": 17
+          },
+          {
+            "t": "Split PDF",
+            "w": 60,
+            "h": 17
+          }
+        ]
+      },
+      "button": "Rotate PDF",
+      "result": {
+        "kind": "OK"
+      },
+      "message": "Done! 1 file ready. Rotated 5 page(s) by 90°. phone-test_rotated.pdf 1.6 KB Download 100% private — runs on your device No queues, no",
+      "outputs": [
+        "phone-test.pdf 2.1 KB",
+        "phone-test_rotated.pdf 1.6 KB Download"
+      ],
+      "download": {
+        "name": "phone-test_rotated.pdf",
+        "bytes": 1618
+      },
+      "ms": 4480,
+      "consoleErrors": []
+    },
+    {
+      "slug": "compress-pdf",
+      "status": 200,
+      "layout": {
+        "hScroll": false,
+        "scrollWidth": 390,
+        "vw": 390,
+        "wide": [],
+        "smallTaps": 48,
+        "totalTaps": 62,
+        "smallest": [
+          {
+            "t": "Home",
+            "w": 34,
+            "h": 16
+          },
+          {
+            "t": "Tools",
+            "w": 31,
+            "h": 16
+          },
+          {
+            "t": "Merge PDF",
+            "w": 74,
+            "h": 17
+          },
+          {
+            "t": "Split PDF",
+            "w": 60,
+            "h": 17
+          }
+        ]
+      },
+      "button": "Compress PDF",
+      "result": {
+        "kind": "OK"
+      },
+      "message": "Done! 1 file ready. Output is 0.06 MB (original 0.00 MB) — this PDF was already well compressed. phone-test_compressed.pdf 63.6 KB Do",
+      "outputs": [
+        "phone-test.pdf 2.1 KB",
+        "phone-test_compressed.pdf 63.6 KB Download"
+      ],
+      "download": {
+        "name": "phone-test_compressed.pdf",
+        "bytes": 65132
+      },
+      "ms": 4603,
+      "consoleErrors": []
+    },
+    {
+      "slug": "grayscale-pdf",
+      "status": 200,
+      "layout": {
+        "hScroll": false,
+        "scrollWidth": 390,
+        "vw": 390,
+        "wide": [],
+        "smallTaps": 48,
+        "totalTaps": 58,
+        "smallest": [
+          {
+            "t": "Home",
+            "w": 34,
+            "h": 16
+          },
+          {
+            "t": "Tools",
+            "w": 31,
+            "h": 16
+          },
+          {
+            "t": "Merge PDF",
+            "w": 74,
+            "h": 17
+          },
+          {
+            "t": "Split PDF",
+            "w": 60,
+            "h": 17
+          }
+        ]
+      },
+      "button": "Convert",
+      "result": {
+        "kind": "OK"
+      },
+      "message": "Done! 1 file ready. All 5 page(s) converted to true grayscale. phone-test_grayscale.pdf 104.9 KB Download 100% private — runs on your",
+      "outputs": [
+        "phone-test.pdf 2.1 KB",
+        "phone-test_grayscale.pdf 104.9 KB Download"
+      ],
+      "download": {
+        "name": "phone-test_grayscale.pdf",
+        "bytes": 107404
+      },
+      "ms": 4968,
+      "consoleErrors": []
+    },
+    {
+      "slug": "pdf-to-jpg",
+      "status": 200,
+      "layout": {
+        "hScroll": false,
+        "scrollWidth": 390,
+        "vw": 390,
+        "wide": [],
+        "smallTaps": 48,
+        "totalTaps": 59,
+        "smallest": [
+          {
+            "t": "Home",
+            "w": 34,
+            "h": 16
+          },
+          {
+            "t": "Tools",
+            "w": 31,
+            "h": 16
+          },
+          {
+            "t": "Merge PDF",
+            "w": 74,
+            "h": 17
+          },
+          {
+            "t": "Split PDF",
+            "w": 60,
+            "h": 17
+          }
+        ]
+      },
+      "button": "Convert pages",
+      "result": {
+        "kind": "OK"
+      },
+      "message": "Done! 5 files ready. 5 image(s) exported at 2× resolution. phone-test_page-1.jpg 24.0 KB Download phone-test_page-2.jpg 24.4 KB Downl",
+      "outputs": [
+        "phone-test_page-1.jpg 24.0 KB Download",
+        "phone-test_page-2.jpg 24.4 KB Download",
+        "phone-test_page-3.jpg 24.6 KB Download",
+        "phone-test_page-4.jpg 24.4 KB Download",
+        "phone-test_page-5.jpg 24.5 KB Download"
+      ],
+      "download": {
+        "name": "phone-test_page-1.jpg",
+        "bytes": 24622
+      },
+      "ms": 4395,
+      "consoleErrors": []
+    },
+    {
+      "slug": "jpg-to-pdf",
+      "status": 200,
+      "layout": {
+        "hScroll": false,
+        "scrollWidth": 390,
+        "vw": 390,
+        "wide": [],
+        "smallTaps": 48,
+        "totalTaps": 59,
+        "smallest": [
+          {
+            "t": "Home",
+            "w": 34,
+            "h": 16
+          },
+          {
+            "t": "Tools",
+            "w": 31,
+            "h": 16
+          },
+          {
+            "t": "Merge PDF",
+            "w": 74,
+            "h": 17
+          },
+          {
+            "t": "Split PDF",
+            "w": 60,
+            "h": 17
+          }
+        ]
+      },
+      "button": "Create PDF",
+      "result": {
+        "kind": "OK"
+      },
+      "message": "Done! 1 file ready. 2 image(s) converted. images.pdf 1.9 KB Download 100% private — runs on your device No queues, no waiting Nothing",
+      "outputs": [
+        "one.png 83 B",
+        "two.png 83 B",
+        "images.pdf 1.9 KB Download"
+      ],
+      "download": {
+        "name": "images.pdf",
+        "bytes": 1912
+      },
+      "ms": 4006,
+      "consoleErrors": []
+    },
+    {
+      "slug": "watermark-pdf",
+      "status": 200,
+      "layout": {
+        "hScroll": false,
+        "scrollWidth": 390,
+        "vw": 390,
+        "wide": [],
+        "smallTaps": 48,
+        "totalTaps": 61,
+        "smallest": [
+          {
+            "t": "Home",
+            "w": 34,
+            "h": 16
+          },
+          {
+            "t": "Tools",
+            "w": 31,
+            "h": 16
+          },
+          {
+            "t": "Merge PDF",
+            "w": 74,
+            "h": 17
+          },
+          {
+            "t": "Split PDF",
+            "w": 60,
+            "h": 17
+          }
+        ]
+      },
+      "button": "Add watermark",
+      "result": {
+        "kind": "OK"
+      },
+      "message": "Done! 1 file ready. “CONFIDENTIAL” applied on 5 page(s) — center band, 45°, 25% opacity. phone-test_watermarked.pdf 3.2 KB Download 1",
+      "outputs": [
+        "phone-test.pdf 2.1 KB",
+        "phone-test_watermarked.pdf 3.2 KB Download"
+      ],
+      "download": {
+        "name": "phone-test_watermarked.pdf",
+        "bytes": 3249
+      },
+      "ms": 7763,
+      "consoleErrors": []
+    },
+    {
+      "slug": "page-numbers",
+      "status": 200,
+      "layout": {
+        "hScroll": false,
+        "scrollWidth": 390,
+        "vw": 390,
+        "wide": [],
+        "smallTaps": 48,
+        "totalTaps": 61,
+        "smallest": [
+          {
+            "t": "Home",
+            "w": 34,
+            "h": 16
+          },
+          {
+            "t": "Tools",
+            "w": 31,
+            "h": 16
+          },
+          {
+            "t": "Merge PDF",
+            "w": 74,
+            "h": 17
+          },
+          {
+            "t": "Split PDF",
+            "w": 60,
+            "h": 17
+          }
+        ]
+      },
+      "button": "Add numbers",
+      "result": {
+        "kind": "OK"
+      },
+      "message": "Done! 1 file ready. phone-test_numbered.pdf 2.8 KB Download 100% private — runs on your device No queues, no waiting Nothing stored on",
+      "outputs": [
+        "phone-test.pdf 2.1 KB",
+        "phone-test_numbered.pdf 2.8 KB Download"
+      ],
+      "download": {
+        "name": "phone-test_numbered.pdf",
+        "bytes": 2874
+      },
+      "ms": 4658,
+      "consoleErrors": []
+    },
+    {
+      "slug": "header-footer",
+      "status": 200,
+      "layout": {
+        "hScroll": false,
+        "scrollWidth": 390,
+        "vw": 390,
+        "wide": [],
+        "smallTaps": 48,
+        "totalTaps": 59,
+        "smallest": [
+          {
+            "t": "Home",
+            "w": 34,
+            "h": 16
+          },
+          {
+            "t": "Tools",
+            "w": 31,
+            "h": 16
+          },
+          {
+            "t": "Merge PDF",
+            "w": 74,
+            "h": 17
+          },
+          {
+            "t": "Split PDF",
+            "w": 60,
+            "h": 17
+          }
+        ]
+      },
+      "button": "Apply",
+      "result": {
+        "kind": "OK"
+      },
+      "message": "Done! 1 file ready. phone-test_styled.pdf 2.8 KB Download 100% private — runs on your device No queues, no waiting Nothing stored on a",
+      "outputs": [
+        "phone-test.pdf 2.1 KB",
+        "phone-test_styled.pdf 2.8 KB Download"
+      ],
+      "download": {
+        "name": "phone-test_styled.pdf",
+        "bytes": 2888
+      },
+      "ms": 4655,
+      "consoleErrors": []
+    },
+    {
+      "slug": "crop-pdf",
+      "status": 200,
+      "layout": {
+        "hScroll": false,
+        "scrollWidth": 390,
+        "vw": 390,
+        "wide": [],
+        "smallTaps": 48,
+        "totalTaps": 58,
+        "smallest": [
+          {
+            "t": "Home",
+            "w": 34,
+            "h": 16
+          },
+          {
+            "t": "Tools",
+            "w": 31,
+            "h": 16
+          },
+          {
+            "t": "Merge PDF",
+            "w": 74,
+            "h": 17
+          },
+          {
+            "t": "Split PDF",
+            "w": 60,
+            "h": 17
+          }
+        ]
+      },
+      "cropBox": {
+        "w": 14,
+        "h": 14
+      },
+      "cropReadout": "Crop PDF",
+      "button": "Crop PDF",
+      "result": {
+        "kind": "OK"
+      },
+      "message": "Done! 1 file ready. Cropped 5 page(s). The trimmed area is removed from the page, not hidden. phone-test_cropped.pdf 1.6 KB Download ",
+      "outputs": [
+        "phone-test.pdf 2.1 KB",
+        "phone-test_cropped.pdf 1.6 KB Download"
+      ],
+      "download": {
+        "name": "phone-test_cropped.pdf",
+        "bytes": 1638
+      },
+      "ms": 4736,
+      "consoleErrors": []
+    },
+    {
+      "slug": "flatten-pdf",
+      "status": 200,
+      "layout": {
+        "hScroll": false,
+        "scrollWidth": 390,
+        "vw": 390,
+        "wide": [],
+        "smallTaps": 48,
+        "totalTaps": 59,
+        "smallest": [
+          {
+            "t": "Home",
+            "w": 34,
+            "h": 16
+          },
+          {
+            "t": "Tools",
+            "w": 31,
+            "h": 16
+          },
+          {
+            "t": "Merge PDF",
+            "w": 74,
+            "h": 17
+          },
+          {
+            "t": "Split PDF",
+            "w": 60,
+            "h": 17
+          }
+        ]
+      },
+      "button": "Flatten",
+      "result": {
+        "kind": "OK"
+      },
+      "message": "Done! 1 file ready. Flattened 5 page(s) — form fields and annotations are baked into the page, so nothing is editable or removable any",
+      "outputs": [
+        "phone-test.pdf 2.1 KB",
+        "phone-test_flattened.pdf 124.1 KB Download"
+      ],
+      "download": {
+        "name": "phone-test_flattened.pdf",
+        "bytes": 127077
+      },
+      "ms": 4667,
+      "consoleErrors": []
+    },
+    {
+      "slug": "pdf-to-text",
+      "status": 200,
+      "layout": {
+        "hScroll": false,
+        "scrollWidth": 390,
+        "vw": 390,
+        "wide": [],
+        "smallTaps": 48,
+        "totalTaps": 58,
+        "smallest": [
+          {
+            "t": "Home",
+            "w": 34,
+            "h": 16
+          },
+          {
+            "t": "Tools",
+            "w": 31,
+            "h": 16
+          },
+          {
+            "t": "Merge PDF",
+            "w": 74,
+            "h": 17
+          },
+          {
+            "t": "Split PDF",
+            "w": 60,
+            "h": 17
+          }
+        ]
+      },
+      "button": "Extract text",
+      "result": {
+        "kind": "OK"
+      },
+      "message": "Done! 1 file ready. Extracted text from 5 page(s). If the file is a scan, run OCR instead. phone-test.txt 382 B Download 100% private",
+      "outputs": [
+        "phone-test.pdf 2.1 KB",
+        "phone-test.txt 382 B Download"
+      ],
+      "download": {
+        "name": "phone-test.txt",
+        "bytes": 382
+      },
+      "ms": 4840,
+      "consoleErrors": []
+    },
+    {
+      "slug": "protect-pdf",
+      "status": 200,
+      "layout": {
+        "hScroll": false,
+        "scrollWidth": 390,
+        "vw": 390,
+        "wide": [],
+        "smallTaps": 48,
+        "totalTaps": 56,
+        "smallest": [
+          {
+            "t": "Home",
+            "w": 34,
+            "h": 16
+          },
+          {
+            "t": "Tools",
+            "w": 31,
+            "h": 16
+          },
+          {
+            "t": "Merge PDF",
+            "w": 74,
+            "h": 17
+          },
+          {
+            "t": "Split PDF",
+            "w": 60,
+            "h": 17
+          }
+        ]
+      },
+      "button": "Protect",
+      "result": {
+        "kind": "OK"
+      },
+      "message": "Done! 1 file ready. Encrypted with AES-256. Anyone opening it will need the password. phone-test_protected.pdf 3.1 KB Download 100% p",
+      "outputs": [
+        "phone-test.pdf 2.1 KB",
+        "phone-test_protected.pdf 3.1 KB Download"
+      ],
+      "download": {
+        "name": "phone-test_protected.pdf",
+        "bytes": 3147
+      },
+      "ms": 4940,
+      "consoleErrors": []
+    },
+    {
+      "slug": "unlock-pdf",
+      "status": 200,
+      "layout": {
+        "hScroll": false,
+        "scrollWidth": 390,
+        "vw": 390,
+        "wide": [],
+        "smallTaps": 48,
+        "totalTaps": 56,
+        "smallest": [
+          {
+            "t": "Home",
+            "w": 34,
+            "h": 16
+          },
+          {
+            "t": "Tools",
+            "w": 31,
+            "h": 16
+          },
+          {
+            "t": "Merge PDF",
+            "w": 74,
+            "h": 17
+          },
+          {
+            "t": "Split PDF",
+            "w": 60,
+            "h": 17
+          }
+        ]
+      },
+      "button": "Unlock",
+      "result": {
+        "kind": "OK"
+      },
+      "message": "Done! 1 file ready. This PDF wasn't password protected — nothing to remove. phone-test.pdf 2.6 KB Download 100% private — runs on you",
+      "outputs": [
+        "phone-test.pdf 2.1 KB",
+        "phone-test.pdf 2.6 KB Download"
+      ],
+      "download": {
+        "name": "phone-test.pdf",
+        "bytes": 2639
+      },
+      "ms": 3725,
+      "consoleErrors": []
+    },
+    {
+      "slug": "repair-pdf",
+      "status": 200,
+      "layout": {
+        "hScroll": false,
+        "scrollWidth": 390,
+        "vw": 390,
+        "wide": [],
+        "smallTaps": 48,
+        "totalTaps": 56,
+        "smallest": [
+          {
+            "t": "Home",
+            "w": 34,
+            "h": 16
+          },
+          {
+            "t": "Tools",
+            "w": 31,
+            "h": 16
+          },
+          {
+            "t": "Merge PDF",
+            "w": 74,
+            "h": 17
+          },
+          {
+            "t": "Split PDF",
+            "w": 60,
+            "h": 17
+          }
+        ]
+      },
+      "button": "Repair",
+      "result": {
+        "kind": "OK"
+      },
+      "message": "Done! 1 file ready. File structure rebuilt — all 5 page(s) recovered into a clean PDF. phone-test_repaired.pdf 1.6 KB Download 100% p",
+      "outputs": [
+        "phone-test.pdf 2.1 KB",
+        "phone-test_repaired.pdf 1.6 KB Download"
+      ],
+      "download": {
+        "name": "phone-test_repaired.pdf",
+        "bytes": 1615
+      },
+      "ms": 4411,
+      "consoleErrors": []
+    },
+    {
+      "slug": "ocr-pdf",
+      "status": 200,
+      "layout": {
+        "hScroll": false,
+        "scrollWidth": 390,
+        "vw": 390,
+        "wide": [],
+        "smallTaps": 48,
+        "totalTaps": 59,
+        "smallest": [
+          {
+            "t": "Home",
+            "w": 34,
+            "h": 16
+          },
+          {
+            "t": "Tools",
+            "w": 31,
+            "h": 16
+          },
+          {
+            "t": "Merge PDF",
+            "w": 74,
+            "h": 17
+          },
+          {
+            "t": "Split PDF",
+            "w": 60,
+            "h": 17
+          }
+        ]
+      },
+      "button": "Run OCR",
+      "result": {
+        "kind": "OK"
+      },
+      "message": "Done! 2 files ready. OCR complete for 5 page(s) (ENG). The PDF looks identical but the text is now selectable and searchable — try Ctr",
+      "outputs": [
+        "phone-test.pdf 2.1 KB",
+        "phone-test_searchable.pdf 240.5 KB Download",
+        "phone-test.txt 378 B Download"
+      ],
+      "download": {
+        "name": "phone-test_searchable.pdf",
+        "bytes": 246265
+      },
+      "ms": 9216,
+      "consoleErrors": []
+    },
+    {
+      "slug": "pdf-to-word",
+      "status": 200,
+      "layout": {
+        "hScroll": false,
+        "scrollWidth": 390,
+        "vw": 390,
+        "wide": [],
+        "smallTaps": 48,
+        "totalTaps": 59,
+        "smallest": [
+          {
+            "t": "Home",
+            "w": 34,
+            "h": 16
+          },
+          {
+            "t": "Tools",
+            "w": 31,
+            "h": 16
+          },
+          {
+            "t": "Merge PDF",
+            "w": 74,
+            "h": 17
+          },
+          {
+            "t": "Split PDF",
+            "w": 60,
+            "h": 17
+          }
+        ]
+      },
+      "button": "Convert",
+      "result": {
+        "kind": "OK"
+      },
+      "message": "Done! 1 file ready. Extracted text from 5 page(s) into an editable Word document (layout and images are not carried over). phone-test",
+      "outputs": [
+        "phone-test.pdf 2.1 KB",
+        "phone-test.docx 9.4 KB Download"
+      ],
+      "download": {
+        "name": "phone-test.docx",
+        "bytes": 9581
+      },
+      "ms": 4775,
+      "consoleErrors": []
+    },
+    {
+      "slug": "pdf-to-excel",
+      "status": 200,
+      "layout": {
+        "hScroll": false,
+        "scrollWidth": 390,
+        "vw": 390,
+        "wide": [],
+        "smallTaps": 48,
+        "totalTaps": 59,
+        "smallest": [
+          {
+            "t": "Home",
+            "w": 34,
+            "h": 16
+          },
+          {
+            "t": "Tools",
+            "w": 31,
+            "h": 16
+          },
+          {
+            "t": "Merge PDF",
+            "w": 74,
+            "h": 17
+          },
+          {
+            "t": "Split PDF",
+            "w": 60,
+            "h": 17
+          }
+        ]
+      },
+      "button": "Convert",
+      "result": {
+        "kind": "OK"
+      },
+      "message": "Done! 1 file ready. Extracted 2 row(s) across 1 column(s) from 5 page(s). Complex layouts may need touch-ups. phone-test.xlsx 15.9 KB",
+      "outputs": [
+        "phone-test.pdf 2.1 KB",
+        "phone-test.xlsx 15.9 KB Download"
+      ],
+      "download": {
+        "name": "phone-test.xlsx",
+        "bytes": 16241
+      },
+      "ms": 4264,
+      "consoleErrors": []
+    },
+    {
+      "slug": "pdf-to-ppt",
+      "status": 200,
+      "layout": {
+        "hScroll": false,
+        "scrollWidth": 390,
+        "vw": 390,
+        "wide": [],
+        "smallTaps": 48,
+        "totalTaps": 59,
+        "smallest": [
+          {
+            "t": "Home",
+            "w": 34,
+            "h": 16
+          },
+          {
+            "t": "Tools",
+            "w": 31,
+            "h": 16
+          },
+          {
+            "t": "Merge PDF",
+            "w": 74,
+            "h": 17
+          },
+          {
+            "t": "Split PDF",
+            "w": 60,
+            "h": 17
+          }
+        ]
+      },
+      "button": "Convert",
+      "result": {
+        "kind": "OK"
+      },
+      "message": "Done! 1 file ready. 5 slide(s) created — each page is a full-slide image, so the design is preserved exactly. phone-test.pptx 179.3 K",
+      "outputs": [
+        "phone-test.pdf 2.1 KB",
+        "phone-test.pptx 179.3 KB Download"
+      ],
+      "download": {
+        "name": "phone-test.pptx",
+        "bytes": 183579
+      },
+      "ms": 5148,
+      "consoleErrors": []
+    },
+    {
+      "slug": "html-to-pdf",
+      "status": 200,
+      "layout": {
+        "hScroll": false,
+        "scrollWidth": 390,
+        "vw": 390,
+        "wide": [],
+        "smallTaps": 48,
+        "totalTaps": 59,
+        "smallest": [
+          {
+            "t": "Home",
+            "w": 34,
+            "h": 16
+          },
+          {
+            "t": "Tools",
+            "w": 31,
+            "h": 16
+          },
+          {
+            "t": "Merge PDF",
+            "w": 74,
+            "h": 17
+          },
+          {
+            "t": "Split PDF",
+            "w": 60,
+            "h": 17
+          }
+        ]
+      },
+      "button": "Convert",
+      "result": {
+        "kind": "OK"
+      },
+      "message": "Done! 1 file ready. Converted to a 2-page PDF. phone-page.pdf 36.8 KB Download 100% private — runs on your device No queues, no waiti",
+      "outputs": [
+        "phone-page.pdf 36.8 KB Download"
+      ],
+      "download": {
+        "name": "phone-page.pdf",
+        "bytes": 37656
+      },
+      "ms": 5071,
+      "consoleErrors": []
+    },
+    {
+      "slug": "pdf-to-pdfa",
+      "status": 200,
+      "layout": {
+        "hScroll": false,
+        "scrollWidth": 390,
+        "vw": 390,
+        "wide": [],
+        "smallTaps": 48,
+        "totalTaps": 59,
+        "smallest": [
+          {
+            "t": "Home",
+            "w": 34,
+            "h": 16
+          },
+          {
+            "t": "Tools",
+            "w": 31,
+            "h": 16
+          },
+          {
+            "t": "Merge PDF",
+            "w": 74,
+            "h": 17
+          },
+          {
+            "t": "Split PDF",
+            "w": 60,
+            "h": 17
+          }
+        ]
+      },
+      "button": "Convert",
+      "result": {
+        "kind": "OK"
+      },
+      "message": "Done! 1 file ready. Converted to PDF/A-2B with embedded sRGB color profile. Fonts that were not embedded in the original remain a vali",
+      "outputs": [
+        "phone-test.pdf 2.1 KB",
+        "phone-test_PDF-A-2B.pdf 5.5 KB Download"
+      ],
+      "download": {
+        "name": "phone-test_PDF-A-2B.pdf",
+        "bytes": 5622
+      },
+      "ms": 4076,
+      "consoleErrors": []
+    },
+    {
+      "slug": "compare-pdf",
+      "status": 200,
+      "layout": {
+        "hScroll": false,
+        "scrollWidth": 390,
+        "vw": 390,
+        "wide": [],
+        "smallTaps": 48,
+        "totalTaps": 59,
+        "smallest": [
+          {
+            "t": "Home",
+            "w": 34,
+            "h": 16
+          },
+          {
+            "t": "Tools",
+            "w": 31,
+            "h": 16
+          },
+          {
+            "t": "Merge PDF",
+            "w": 74,
+            "h": 17
+          },
+          {
+            "t": "Split PDF",
+            "w": 60,
+            "h": 17
+          }
+        ]
+      },
+      "button": "Compare",
+      "result": {
+        "kind": "OK"
+      },
+      "message": "Done! 1 file ready. No differences found across 5 page(s). The report PDF confirms the two files render identically. comparison_v1_vs",
+      "outputs": [
+        "v1.pdf 2.1 KB",
+        "v2.pdf 2.1 KB",
+        "comparison_v1_vs_v2.pdf 1.2 KB Download"
+      ],
+      "download": {
+        "name": "comparison_v1_vs_v2.pdf",
+        "bytes": 1181
+      },
+      "ms": 4617,
+      "consoleErrors": []
+    }
+  ],
+  "editor": {
+    "slug": "editor",
+    "canvases": [
+      {
+        "w": 330,
+        "h": 427,
+        "painted": 6400
+      },
+      {
+        "w": 330,
+        "h": 427,
+        "painted": 6400
+      },
+      {
+        "w": 330,
+        "h": 427,
+        "painted": 6400
+      },
+      {
+        "w": 300,
+        "h": 150,
+        "painted": 0
+      },
+      {
+        "w": 300,
+        "h": 150,
+        "painted": 0
+      },
+      {
+        "w": 300,
+        "h": 150,
+        "painted": 0
+      }
+    ],
+    "rendered": true,
+    "zoom": "?",
+    "viewportFit": {
+      "canvasCssWidth": 153,
+      "canvasCssHeight": 198,
+      "bitmap": "300x150",
+      "needsHorizontalScroll": false
+    },
+    "pagesLabel": "PAGES 3",
+    "annotationAdded": false,
+    "download": {
+      "name": "sample-report_edited.pdf",
+      "bytes": 3950
+    },
+    "consoleErrors": []
+  }
+}
